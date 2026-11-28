@@ -24,6 +24,7 @@ function App() {
       <div className="container">
         <Header />
         <main className="main-content">
+          {/* One route per page */}
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
@@ -31,7 +32,7 @@ function App() {
             <Route path="/education" element={<Education />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/services" element={<Services />} />
-
+            {/* Catch unknown pages */}
             <Route path="*" element={<h1>Page Not Found</h1>} />
           </Routes>
         </main>

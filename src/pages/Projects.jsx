@@ -14,7 +14,7 @@ function Projects() {
         <h1 className="section-title">My Projects</h1>
 
         <div className="link-grid">
-          {/* <!-- Project 1: Budget Tracker --> */}
+          {/* Project 1: Budget Tracker */}
           <div className="link-card">
               <img src="/images/project-budget.png" alt="Budget Tracker System" />
               <h3>Budget Tracker System</h3>
@@ -29,7 +29,7 @@ function Projects() {
                   automated threshold alerts and data visualization dashboards.</p>
           </div>
 
-          {/* <!-- Project 2: Student Manager WPF --> */}
+          {/* Project 2: Student Manager WPF */}
           <div className="link-card">
               <img src="/images/project-wpf.png" alt="Student Manager WPF" />
               <h3>Student Manager WPF</h3>
@@ -44,7 +44,7 @@ function Projects() {
                   ensures data integrity and clear user feedback.</p>
           </div>
 
-          {/* <!-- Project 3: Anti-Drug Campaign --> */}
+          {/* Project 3: Anti-Drug Campaign */}
           <div className="link-card">
               <img src="/images/project-antidrug.png" alt="Anti-Drug Campaign" />
               <h3>Anti-Drug Campaign</h3>

@@ -12,12 +12,14 @@ import '../components/style.css';
 function Contact() {
   const navigate = useNavigate();
 
+  // To hold fields
   const [formData, setFormData] = useState({
     firstName: '', lastName: '', 
     contactNumber: '', email: '', message: ''
   });
 
   const handleChange = (e) => {
+    // To replace only changed fields
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
   };
