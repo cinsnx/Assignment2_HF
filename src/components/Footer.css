@@ -1,0 +1,14 @@
+/*
+ * File name: Footer.css
+ * Student's Name: Fu Hanxue
+ * StudentID: 2024110520
+ * Date: 2026-11-26
+ */
+
+footer {
+    text-align: center;
+    padding: 1vh;
+    color: var(--color-muted);
+    font-size: 12px;
+    margin-top: 0;
+}

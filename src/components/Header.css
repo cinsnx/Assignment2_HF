@@ -1,0 +1,116 @@
+/*
+ * File name: Header.css
+ * Student's Name: Fu Hanxue
+ * StudentID: 2024110520
+ * Date: 2026-11-26
+ */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2.5vh 5vw;
+    background: linear-gradient(180deg, #004A7A 0%, #0070B8 50%, #00B9ED 100%);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    box-sizing: border-box;
+  }
+
+.navbar a {
+    flex-shrink: 0;
+}
+  
+.navbar a img {
+    height: 20vh;
+    width: auto;
+    filter:
+        drop-shadow(1px 0 5px #004A7A3D)
+        drop-shadow(-1px 0 5px #004A7A3D)
+        drop-shadow(0 1px 5px #004A7A3D)
+        drop-shadow(0 -1px 5px #004A7A3D);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: clamp(10px, 2vw, 24px);
+    flex: 1;
+    justify-content: flex-end;
+    margin-left: clamp(20px, 4vw, 80px);
+}
+
+.nav-links li {
+    display: flex;
+    justify-content: center;
+}
+
+.nav-links a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px 15px;
+    color: var(--color-bg);
+    font-weight: 500;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+.nav-links a:hover {
+    color: #ACECFF;
+    text-decoration: underline;
+}
+
+/* mobile interface */
+@media (max-width: 720px) {
+    .navbar {
+        position: sticky;
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+        padding: 8px 12px;
+    }
+  
+    .navbar a img { 
+        height: 52px; 
+    }
+  
+    .nav-links {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        width: 100%;
+        gap: 8px;
+        margin-left: 0;
+        padding: 0;
+    }
+
+    .nav-links li {
+        width: 100%; 
+        display: flex;
+    }
+
+    .nav-links a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 6px 0;
+        border-radius: 6px;
+        
+        background-color: rgba(255, 255, 255, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+
+        color: #fff; 
+        font-size: 13px;
+        font-weight: 500;
+    }
+    
+    .nav-links a:hover {
+        background-color: #ACECFF;
+        color: var(--color-primary-dark);
+        text-decoration: none;
+    }
+}  

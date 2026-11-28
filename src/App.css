@@ -1,0 +1,57 @@
+/*
+ * File name: App.css
+ * Student's Name: Fu Hanxue
+ * StudentID: 2024110520
+ * Date: 2026-11-26
+ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-bg: #F4FAFD;
+  --color-surface: #ffffff;
+  --color-text: #223344;
+  --color-muted: #667788;
+  --color-primary: #0070B8;
+  --color-primary-dark: #004A7A;
+  --radius: 12px;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  font-family: serif, Consolas,monospace;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+main {
+  max-width: 80vw;
+  margin: 0 auto;
+  margin-top: 17vh !important;
+  min-height: 60vh;
+  margin-bottom: 0;
+  padding: 5vh 5vw;
+}
+
+/* mobile interface */
+@media (max-width: 720px) {
+  main {
+    margin-top: 0 !important;
+    padding: 20px 16px 48px;
+  }
+}

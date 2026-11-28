@@ -1,0 +1,369 @@
+/*
+ * File name: style.css
+ * Student's Name: Fu Hanxue
+ * StudentID: 2024110520
+ * Date: 2026-11-28
+ */
+
+    /* button */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+  background: transparent;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+.btn:hover {
+  background: var(--color-primary);
+  color: #fff;
+  /* transform: translateY(-2px); */
+}
+
+    /* title */
+.section-title {
+  font-size: 1.6rem;
+  margin: 40px 0;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 60px;
+  height: 4px;
+  background: var(--color-primary);
+  border-radius: 2px;
+}
+
+    /* hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 40px 0 0;
+}
+
+.hero-text {
+  flex: 1 1 340px;
+  min-width: 0;
+}
+
+.hero-greeting {
+  color: var(--color-primary);
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.hero-name {
+  color: var(--color-primary-dark);
+  font-size: 3rem;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero-major {
+  display: inline-block;
+  font-size: 1.2rem;
+  color: var(--color-text);
+  font-weight: 500;
+  margin: 0;
+  vertical-align: baseline;
+  list-style: inside;
+}
+
+.hero-tagline {
+  font-size: 1.05rem;
+  color: var(--color-muted);
+  /* max-width: 520px; */
+  margin-top: 20px;
+}
+
+.hero-actions {
+  margin-top: 28px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-visual {
+  flex: 0 1 260px;
+  min-width: 96px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-logo {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 20px rgba(3, 82, 255, 0.25));
+}
+
+.mission ul li{
+  list-style: inside circle;
+  margin: 30px 50px;
+}
+
+.mission-text {
+  color: var(--color-text);
+  font-size: 1.05rem;
+  margin: 15px 0;
+  list-style: inside;
+  display: inline;
+}
+
+/* link */
+.link-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.link-card {
+  display: block;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  border: var(--color-surface) solid 1px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+  text-decoration: none;
+  color: inherit;
+  transition: border 0.2s, transform 0.2s;
+}
+
+.link-card:hover {
+  border: #004A7A solid 1px;
+}
+a.link-card:hover {
+  transform: translateY(-4px);
+}
+
+.link-card h3 {
+  margin: 0 0 8px;
+  color: var(--color-primary);
+}
+
+.link-card p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.contact-grid .link-card:hover {
+  border: var(--color-surface) solid 1px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--color-surface);
+  padding: 24px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 16px;
+  border: 1px solid #d0d8e0;
+  border-radius: var(--radius);
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--color-primary);
+}
+
+.contact-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contact-form .btn {
+  align-self: flex-end;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.contact-form .btn:hover {
+  transform: none;
+}
+
+.link-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover; 
+  border-radius: 8px;
+  margin-bottom: 16px;
+  border: inherit;
+}
+
+.link-card:hover img{
+  border: #004A7A solid 1px;
+}
+
+.link-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.link-card p:last-child {
+  margin-bottom: 0;
+}
+
+.link-card strong {
+  color: var(--color-primary-dark);
+}
+
+.link-grid {
+  align-items: stretch;
+  margin-top: 50px;
+}
+
+.education-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* mobile interface */
+@media (max-width: 720px) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 96px;
+    column-gap: 16px;
+    row-gap: 6px;
+    align-items: center;
+    padding: 16px 0 40px;
+  }
+
+  .hero-text { display: contents; }
+
+  .hero-greeting { 
+    grid-column: 1 / -1; 
+    font-size: 0.85rem;
+  }
+
+  .hero-name {
+    grid-column: 1;
+    font-size: 1.9rem;
+    line-height: 1.15;
+    margin: 8px 0;
+    overflow: break-word;
+  }
+
+  .hero-visual {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: center;
+    min-width: 0;
+  }
+
+  .hero-logo {
+    width: 96px;
+    height: 96px;
+  }
+
+  .hero-major { 
+    grid-column: 1 / -1; 
+    font-size: 1rem;
+    margin-top: 4px;
+  }
+
+  .hero-tagline {
+    grid-column: 1 / -1;
+    margin-top: 16px;
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    grid-column: 1 / -1;
+    margin-top: 20px;
+    gap: 10px;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 140px;
+    text-align: center;
+    padding: 10px 14px;
+}
+
+  .section-title {
+    font-size: 1.4rem;
+    margin: 28px 0 20px;
+  }
+
+  .mission ul li {
+    margin: 18px 0;
+    padding-left: 4px;
+  }
+
+  .mission-text {
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .link-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+  }
+
+  .link-card {
+    padding: 18px;
+  }
+
+  .link-card img {
+    height: 160px;
+    object-position: center top;
+    margin-bottom: 12px;
+  }
+
+  .education-grid {
+    gap: 16px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .contact-form {
+    padding: 18px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    min-width: 0;
+  }
+}
