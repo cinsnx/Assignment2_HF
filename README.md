@@ -2,6 +2,11 @@ Used 'Link to=' to navigate to a new page, but the page does not automatically r
 
 Deleted 'import React from "react"' as it seems not used.
 
+# Run the project
+- bash
+npm install
+npm run dev
+
 # Project structure
 
 public/
